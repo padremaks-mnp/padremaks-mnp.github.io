@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Жемчужина Таврии — доставка блюд в номера</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav">
+      <a class="brand" href="#top">
+        <span class="brand-small">Отель</span>
+        <span>Жемчужина Таврии</span>
+        <i>★★★★</i>
+      </a>
+      <div class="nav-links">
+        <a href="#menu">Меню</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a>
+      </div>
+      <a class="phone" href="tel:+79900209500">+7 990 020 95 00</a>
+    </nav>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Room service 24/7</p>
+        <h1>Доставка блюд<br>в номера отеля</h1>
+        <p>Закажите любимые блюда и напитки, не выходя из номера. Ресторанное качество, быстрая подача и аккуратная сервировка.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+79900209500">Сделать заказ</a>
+          <span class="time">Доставка от 30 минут</span>
+        </div>
+      </div>
+      <img class="hero-img" src="assets/homepage-updated.png" alt="Доставка блюд в номера">
+    </div>
+  </header>
+
+  <main>
+    <section class="categories" aria-label="Категории меню">
+      <a href="#snacks">Закуски</a><a href="#drinks">Напитки</a><a href="#grill">Гриль</a><a href="#hot">Горячие</a><a href="#pizza">Пицца</a><a href="#soups">Супы</a><a href="#salads">Салаты</a><a href="#pasta">Паста</a>
+    </section>
+
+    <section class="section" id="menu">
+      <p class="eyebrow center">Меню отеля</p>
+      <h2>Популярные блюда</h2>
+      <div class="cards" id="popular"></div>
+    </section>
+
+    <section class="section menu-list">
+      <h2>Полное меню</h2>
+      <div id="menuBlocks"></div>
+    </section>
+
+    <section class="section gallery">
+      <h2>Оригинальные страницы меню</h2>
+      <p>Все позиции собраны на основе предоставленных макетов.</p>
+      <div class="gallery-grid">
+        <img src="assets/3aaa0733-d4c5-4411-8e08-c52efc9e9a29.png" alt="Закуски">
+        <img src="assets/905e9d92-4f08-4215-af6b-eb4a1c52292a.png" alt="Напитки">
+        <img src="assets/16e7d0af-6ac5-41dc-9f44-cf838a7d377c.png" alt="Горячие блюда">
+        <img src="assets/e0485a15-f233-4a7e-b987-3950fccd484b.png" alt="Пицца">
+      </div>
+    </section>
+
+    <section class="features" id="delivery">
+      <article><b>⏱</b><h3>Круглосуточно</h3><p>Заказы принимаются 24/7.</p></article>
+      <article><b>🍽</b><h3>Быстрая доставка</h3><p>От 30 минут до вашего номера.</p></article>
+      <article><b>🌿</b><h3>Свежие продукты</h3><p>Только качественные ингредиенты.</p></article>
+      <article><b>🛎</b><h3>Высокий сервис</h3><p>Забота о гостях отеля.</p></article>
+    </section>
+  </main>
+
+  <aside class="cart" id="cart">
+    <button class="cart-toggle" id="cartToggle">Заказ <span id="cartCount">0</span></button>
+    <div class="cart-panel">
+      <h3>Ваш заказ</h3>
+      <div id="cartItems" class="cart-items">Корзина пуста</div>
+      <div class="total">Итого: <span id="cartTotal">0 ₽</span></div>
+      <a class="btn cart-call" href="tel:+79900209500">Позвонить и заказать</a>
+    </div>
+  </aside>
+
+  <footer id="contacts">
+    <div><b><a href="tel:+79900209500">+7 990 020 95 00</a></b><br>Круглосуточно</div>
+    <div><b>Отель «Жемчужина Таврии»</b><br>Запорожская область, пгт. Кирилловка, ул. Коса-Пересыпь, 58</div>
+    <div><b>Заказ в номер</b><br>Нажмите кнопку заказа — звонок администратору</div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
